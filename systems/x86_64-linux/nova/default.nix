@@ -25,7 +25,7 @@
   virtualisation.podman.enable = true;
 
   services.intel-lpmd = {
-    enable = false;
+    enable = true;
     configFile = ./intel_lpmd_config_F6_M170.xml;
   };
 
