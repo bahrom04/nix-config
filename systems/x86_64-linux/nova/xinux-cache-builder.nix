@@ -15,13 +15,7 @@
       # Supported target architectures
       systems = [ "x86_64-linux" ];
 
-      # Supported system features (e.g., kvm for VM tests, big-parallel for heavy builds)
-      supportedFeatures = [
-        "nixos-test"
-        "benchmark"
-        "big-parallel"
-        "kvm"
-      ];
+      supportedFeatures = config.nix.settings.system-features;
 
       # Maximum number of concurrent builds on this PC.
       # Only respected when `machineFreeFn = "DynamicWithMaxJobLimit"` is set on the Master node.
