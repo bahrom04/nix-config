@@ -28,8 +28,8 @@
       # Recommendation: maxJobs * buildCores <= total CPU threads.
       buildCores = 4;
 
-      # Relative speed factor (1 is baseline; higher values give this machine higher priority)
-      speedFactor = 1;
+      # higher values give this machine higher priority
+      speedFactor = 2;
     };
   };
 
