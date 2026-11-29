@@ -9,7 +9,7 @@
     # Authentication token (if using sops-nix)
     # you can generate token via openssl rand -hex 32
     # do not forget give token to admin
-    authorizationFile = "/home/bahrom/.config/xinux-cache-builder.txt";
+    authorizationFile = /home/bahrom/.config/xinux-cache-builder.txt;
 
     settings = {
       # Supported target architectures
