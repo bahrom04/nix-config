@@ -19,7 +19,7 @@
 
       # Maximum number of concurrent builds on this PC.
       # Only respected when `machineFreeFn = "DynamicWithMaxJobLimit"` is set on the Master node.
-      maxJobs = 2;
+      maxJobs = 4;
 
       # Number of CPU cores allocated per single build (NIX_BUILD_CORES).
       # Recommendation: maxJobs * buildCores <= total CPU threads.

@@ -8,6 +8,7 @@
   imports = [
     ./modules.nix
     ./hardware-configuration.nix
+    ./xinux-cache-builder.nix
   ]
   ++ [
     inputs.nixos-hardware.nixosModules.novacustom-v560tnx
