@@ -13,7 +13,10 @@
 
     settings = {
       # Supported target architectures
-      systems = [ "x86_64-linux" ];
+      systems = [
+        "x86_64-linux"
+        "x86_64-v3-linux"
+      ];
 
       supportedFeatures = config.nix.settings.system-features;
 
