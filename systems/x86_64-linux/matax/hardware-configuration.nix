@@ -19,12 +19,6 @@
     detected.graphics.enable = true;
   };
 
-  # https://github.com/sched-ext/scx/blob/main/INSTALL.md#nix
-  scx-loader = {
-    enable = true;
-    config.default_sched = "scx_bpfland";
-  };
-
   boot = {
     zswap = {
       enable = true;

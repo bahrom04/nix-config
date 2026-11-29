@@ -1,6 +1,7 @@
-{ pkgs
-, inputs
-, ...
+{
+  pkgs,
+  inputs,
+  ...
 }:
 let
   relago = inputs.relago.packages."${pkgs.stdenv.hostPlatform.system}".default;
@@ -10,6 +11,11 @@ in
     ./hardware-configuration.nix
     ./modules.nix
   ];
+
+  services.scx-loader = {
+    enable = true;
+    config.default_sched = "scx_bpfland";
+  };
 
   services.relago = {
     enable = false;
