@@ -10,11 +10,11 @@ let
   # https://discourse.nixos.org/t/random-freeze-of-system/44766/13
   # https://github.com/NixOS/nixpkgs/pull/561660/changes
   nvidia-source = config.boot.kernelPackages.nvidiaPackages.mkDriver {
-    version = "620.73.04";
-    sha256_64bit = "sha256-tfLi1dqENbMlOTBAFbib9+si/grsjNaQW3puip+bjxs=";
+    version = "620.85.02";
+    sha256_64bit = "sha256-fk2KHmkMo9S5vVZQ0ZRQuGTvlw600Kizp038uEOV5TQ=";
     sha256_aarch64 = lib.fakeSha256;
-    openSha256 = "sha256-+GPU2bXC/QWZTt0eH3dTvI0bMAta1GCdU2WFI4E4LWE=";
-    settingsSha256 = "sha256-Wrv0F7Eo9X/0Xv5DclI9aIe3FcRtbu9okQJuWBjL8es=";
+    openSha256 = "sha256-pMAfJikevW482raBJdRBfqMwP9tJemA2znTVJRumPCo=";
+    settingsSha256 = "sha256-FNI2CPrH4Bwde4lHH4jiR8veuZLkz9mzJqnYfRRkMws=";
     persistencedSha256 = lib.fakeSha256;
   };
 in
