@@ -129,7 +129,6 @@ in
       libadwaita
       libimobiledevice
       libreoffice
-      libva-utils
       libxml2
       lm_sensors
       localsend
@@ -150,7 +149,6 @@ in
       onefetch
       openssl
       pango
-      pciutils
       pinentry-gnome3
       pkg-config
       poedit
@@ -167,7 +165,9 @@ in
       statix
       telegram-desktop
       tree
+      pciutils
       usbutils
+      sysfsutils
       winetricks
       wineWow64Packages.stable
       wl-clipboard

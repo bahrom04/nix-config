@@ -125,7 +125,6 @@ in
     intel-gpu-tools.enable = true;
     cpu.intel = {
       npu.enable = true;
-      sgx.enableDcapCompat = false;
     };
   };
 
