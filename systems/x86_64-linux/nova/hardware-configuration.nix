@@ -44,6 +44,7 @@ in
     # ];
     kernelModules = [
       "fuse"
+      "npu"
     ];
     # kernelParams = [
     #   "xe.force_probe=7d55"
