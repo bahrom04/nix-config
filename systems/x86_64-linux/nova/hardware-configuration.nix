@@ -28,7 +28,7 @@ in
   hardware.facter = {
     enable = true;
     reportPath = ./nova.json;
-    detected.graphics.enable = false;
+    detected.graphics.enable = true;
   };
 
   boot = {
@@ -97,8 +97,8 @@ in
     # CPU (Intel/Ryzen) luchshe kupi ryzen: https://www.youtube.com/watch?v=GOkm2C0rk-w
     nvidia = {
       open = true;
-      # package = nvidia-source;
-      package = config.boot.kernelPackages.nvidiaPackages.stable;
+      package = nvidia-source;
+      # package = config.boot.kernelPackages.nvidiaPackages.stable;
       powerManagement = {
         enable = true;
         finegrained = true;
