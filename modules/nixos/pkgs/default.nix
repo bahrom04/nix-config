@@ -70,6 +70,7 @@ in
       bustle
       cairo
       cargo
+      gcc
       cargo-audit
       cargo-expand
       clippy
