@@ -232,9 +232,6 @@ in
     };
     steam = {
       enable = true;
-      # 1 option
-      # extraCompatPackages = with pkgs; [ proton-cachyos-x86_64_v3 ];
-      # 2 option. chaotic
       # https://www.nyx.chaotic.cx/#:~:text=proton%2Dcachyos%5Fx86%5F64%5Fv3
       extraCompatPackages = [
         pkgs.proton-ge-bin
