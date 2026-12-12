@@ -31,7 +31,7 @@
   };
 
   services.tlp = {
-    enable = true;
+    enable = false;
     settings = {
       CPU_SCALING_GOVERNOR_ON_AC = "performance";
       CPU_ENERGY_PERF_POLICY_ON_AC = "performance";
@@ -55,7 +55,7 @@
       config.default_sched = "scx_bpfland";
     };
     system76-scheduler.enable = false;
-    power-profiles-daemon.enable = false;
+    power-profiles-daemon.enable = true;
     auto-cpufreq = {
       enable = false;
       settings = {
