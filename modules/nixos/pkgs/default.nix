@@ -175,6 +175,7 @@ in
       woeusb # for creating windows usb
       xcp
       xinux-settings
+      acpi
     ];
   };
 
