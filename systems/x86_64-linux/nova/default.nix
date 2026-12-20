@@ -51,7 +51,7 @@
   services = {
     logind.settings.Login.HandleLidSwitch = "suspend-then-hibernate";
     scx-loader = {
-      enable = true;
+      enable = false;
       config.default_sched = "scx_bpfland";
     };
     system76-scheduler.enable = false;
