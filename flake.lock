@@ -121,10 +121,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1797255597,
-        "narHash": "sha256-JmALrym7jFLg1smW4prFfy1QQRjbe61HKHvqlVOuNlk=",
+        "lastModified": 1797949780,
+        "narHash": "sha256-XwF3dhY89Ztg4EbR8qpMmMKSh+DkQxdv7xvbB/QtM/w=",
         "ref": "master",
-        "rev": "6a4d8dfe4ae5803b9a16c7312cd37376afe2cdcb",
+        "rev": "2e99380b326b8007a24c3ab27551a9de8c652e1c",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/mirrors/disko"
@@ -1154,10 +1154,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1797138132,
-        "narHash": "sha256-Pxvay1c8AFqkWxksNkV3MF1vt8HlNSbP+hqBeVnub4U=",
+        "lastModified": 1798249372,
+        "narHash": "sha256-yM6W4sQ/zq3zhPxuGWHf+3YWEmdH2kLDiOzrBLToFt4=",
         "ref": "master",
-        "rev": "e07373d2912055ee814b53067971ab098ac153d6",
+        "rev": "b6cc56a63aff4bbf35f9b147820d3ff55a4acdce",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/mirrors/home-manager"
@@ -1275,10 +1275,10 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1797232957,
-        "narHash": "sha256-aVvBHSNFqc5Ggk5usLnYr8c6/yUx3BW1ckhZNSoGUcs=",
+        "lastModified": 1798150888,
+        "narHash": "sha256-2liMWpyZrp/mq1OVZ93TomMK7CzCnGRvG+BHn9dKmiM=",
         "ref": "release",
-        "rev": "bd6bee82c917133a4992ed83e11306806a46a274",
+        "rev": "70bd3dadd8a7f919029743463e5256865c00b23d",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/mirrors/nix-cachyos-kernel"
@@ -1326,10 +1326,10 @@
         "treefmt-nix": "treefmt-nix_5"
       },
       "locked": {
-        "lastModified": 1797327874,
-        "narHash": "sha256-FMcU0t+m6mLTKExwoIO4N1s/q6hUQWad6uWz5qd1JDU=",
+        "lastModified": 1798106959,
+        "narHash": "sha256-eg9IgoRTlb1xe7WOGxCv+/CalTLU9JBh7vIdoU6JKM4=",
         "ref": "main",
-        "rev": "d82a019369e7733f3c0bb0f5e91239e942745974",
+        "rev": "eb80aa45d81c67889a3a78c671bbcccf684f939e",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/software-center"
@@ -1492,11 +1492,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1797167217,
-        "narHash": "sha256-SLqFLjIXIVGZqYQIufJX9RZ37xT6YQOW2HhmAkyE2RE=",
+        "lastModified": 1798086939,
+        "narHash": "sha256-Mc6ANAQnCVw3upnHWRe4lQ5E3GE7q3Y3ANIU4fvZTJ0=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "3584e7fe41e00d8de92772dde2fd18ea69eb3696",
+        "rev": "6303457f2fb12eb269851596f8f82b0a5997de1d",
         "type": "github"
       },
       "original": {
@@ -1553,10 +1553,10 @@
     },
     "nixpkgs_7": {
       "locked": {
-        "lastModified": 1796840808,
-        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+        "lastModified": 1798133650,
+        "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
         "ref": "nixos-unstable",
-        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/nixpkgs"
@@ -1594,11 +1594,11 @@
         "treefmt-nix": "treefmt-nix_6"
       },
       "locked": {
-        "lastModified": 1796965476,
-        "narHash": "sha256-cdhJ7BDiJEczT1czs18Oq97q4CA1091zcBkVmhGYVyY=",
+        "lastModified": 1797845008,
+        "narHash": "sha256-NbQyRZp+hphzYhctCd5AbctH8gwTEkBoxd6plWxYQEM=",
         "ref": "refs/heads/main",
-        "rev": "73ddb92f3bcf7c7ead054adedd267dab914c8d0c",
-        "revCount": 72,
+        "rev": "b2c0350b0a2e99848aafb486b589d786f8eca2be",
+        "revCount": 74,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/relago"
       },
@@ -2277,10 +2277,10 @@
         "zen-browser": "zen-browser"
       },
       "locked": {
-        "lastModified": 1797231408,
-        "narHash": "sha256-jZak1VYVUdOReztJMQew+cgcaQL/0y0Th1cVkCjHkf4=",
+        "lastModified": 1798297492,
+        "narHash": "sha256-PrPFFheLbn1tUYlNeF6HQ0IwNuJ7UgU28bGDMzcxj60=",
         "ref": "main",
-        "rev": "553e5d3edcc1f193c5073b76f93d4d933521451f",
+        "rev": "1fb8089caad2fbcfb27d25b45729cafa1f665bc6",
         "shallow": true,
         "type": "git",
         "url": "https://git.oss.uzinfocom.uz/xinux/modules"

@@ -135,7 +135,7 @@ in
       localsend
       mangohud
       meson
-      mission-center
+      # mission-center
       mpv
       nautilus-python
       neovim
