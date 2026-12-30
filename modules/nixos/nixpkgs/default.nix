@@ -20,7 +20,8 @@
       ];
       # https://nix.dev/manual/nix/2.35/release-notes/rl-2.35.html#build-performance-improvements
       substituters = [
-        "https://cache.xinux.uz?priority=0&compression=zstd&compression-level=3"
+        "https://cache.xinux.uz?priority=0"
+        # "https://cache.xinux.uz?priority=0&compression=zstd&compression-level=3"
         # "https://attic.xuyh0120.win/lantian" # cachy
         # "https://nyx-cache.chaotic.cx/"
         # "https://nix-community.cachix.org"
