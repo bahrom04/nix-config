@@ -28,7 +28,6 @@ in
       # authenticator
       # autopsy
       # bitwarden-desktop
-      # cambalache
       # cisco-packet-tracer_9
       # cosmic-settings
       # cosmic-settings-daemon
@@ -85,16 +84,18 @@ in
       disko
       element-desktop
       elfx86exts
-      epiphany
       fastfetch
       ffmpeg
       file
       flatpak-builder
-      fractal
       fuse # version 2 for appimages
       gamemode
-      gdk-pixbuf
       geekbench
+
+      cambalache
+      epiphany
+      fractal
+      gdk-pixbuf
       gitte
       gnome-boxes
       gnome-graphs
@@ -106,13 +107,18 @@ in
       gnome-user-share
       gnomeExtensions.gtk4-desktop-icons-ng-ding
       gobject-introspection
-      google-chrome
-      gpufetch
-      gradia
       gtk4
       gtksourceview5
+      lact
+      poedit
+      sqlitebrowser
+      telegram-desktop
+      xinux-settings
+      gimp-with-plugins
+
+      google-chrome
+      gradia
       helix
-      htop
       hunspell
       hunspellDicts.uz_UZ
       icon-library
@@ -120,21 +126,22 @@ in
       impression
       inkscape-with-extensions
       intel-gpu-tools
+      htop
       iotop
+      gpufetch
       jq
       jq-lsp
       jq-zsh-plugin
       kdiskmark
       krb5 # Provides Kerberos support libraries
-      lact
       libadwaita
       libimobiledevice
       libreoffice
       libxml2
       lm_sensors
       localsend
-      mangohud
       meson
+      mangohud
       # mission-center
       mpv
       nautilus-python
@@ -152,7 +159,6 @@ in
       pango
       pinentry-gnome3
       pkg-config
-      poedit
       powertop
       psmisc
       qdiskinfo
@@ -162,9 +168,8 @@ in
       rustfmt
       samba # Provides ntlm_auth
       sops
-      sqlitebrowser
       statix
-      telegram-desktop
+
       tree
       pciutils
       usbutils
@@ -174,8 +179,8 @@ in
       wl-clipboard
       woeusb # for creating windows usb
       xcp
-      xinux-settings
       acpi
+
     ];
   };
 
