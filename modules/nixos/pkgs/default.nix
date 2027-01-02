@@ -33,8 +33,6 @@ in
       # cosmic-settings-daemon
       # dialect
       # formatter
-      # gearlever
-      # gtk devel
       # gtranslator
       # hashcat
       # kdePackages.kleopatra
@@ -60,11 +58,9 @@ in
       #xinux-tour
       #zap
       age
-      app-icon-preview
       appimage-run
       appstream
       asciinema
-      blanket
       bleur
       bustle
       cairo
@@ -75,14 +71,10 @@ in
       clippy
       code-nautilus
       constrict
-      cpu-x
       cpufetch
       crosswords
       deadnix
-      desktop-file-utils
-      discord
       disko
-      element-desktop
       elfx86exts
       fastfetch
       ffmpeg
@@ -91,37 +83,20 @@ in
       fuse # version 2 for appimages
       gamemode
       geekbench
-
-      cambalache
-      epiphany
-      fractal
-      gdk-pixbuf
-      gitte
-      gnome-boxes
-      gnome-graphs
-      gnome-initial-setup
-      gnome-podcasts
-      gnome-power-manager
-      gnome-shell-extensions
-      gnome-tweaks
-      gnome-user-share
-      gnomeExtensions.gtk4-desktop-icons-ng-ding
-      gobject-introspection
-      gtk4
-      gtksourceview5
-      lact
-      poedit
-      sqlitebrowser
-      telegram-desktop
-      xinux-settings
-      gimp-with-plugins
-
-      google-chrome
-      gradia
+      tree
+      desktop-file-utils
+      pciutils
+      usbutils
+      sysfsutils
+      winetricks
+      wineWow64Packages.stable
+      wl-clipboard
+      woeusb # for creating windows usb
+      xcp
+      acpi
       helix
       hunspell
       hunspellDicts.uz_UZ
-      icon-library
       ifuse # optional, to mount using 'ifuse'
       impression
       inkscape-with-extensions
@@ -132,7 +107,6 @@ in
       jq
       jq-lsp
       jq-zsh-plugin
-      kdiskmark
       krb5 # Provides Kerberos support libraries
       libadwaita
       libimobiledevice
@@ -161,7 +135,6 @@ in
       pkg-config
       powertop
       psmisc
-      qdiskinfo
       resources
       rust-analyzer
       rustc
@@ -170,17 +143,40 @@ in
       sops
       statix
 
-      tree
-      pciutils
-      usbutils
-      sysfsutils
-      winetricks
-      wineWow64Packages.stable
-      wl-clipboard
-      woeusb # for creating windows usb
-      xcp
-      acpi
-
+      app-icon-preview
+      blanket
+      element-desktop
+      discord
+      cpu-x
+      cambalache
+      epiphany
+      fractal
+      gdk-pixbuf
+      gitte
+      gnome-boxes
+      gnome-graphs
+      gnome-initial-setup
+      gnome-podcasts
+      gnome-power-manager
+      gnome-shell-extensions
+      gnome-tweaks
+      gnome-user-share
+      gnomeExtensions.gtk4-desktop-icons-ng-ding
+      gobject-introspection
+      gtk4
+      gtksourceview5
+      lact
+      poedit
+      sqlitebrowser
+      telegram-desktop
+      xinux-settings
+      gimp-with-plugins
+      google-chrome
+      gradia
+      icon-library
+      kdiskmark
+      qdiskinfo
+      gearlever
     ];
   };
 
@@ -211,8 +207,8 @@ in
       binfmt = true;
       package = pkgs.appimage-run.override {
         extraPkgs = pkgs: [
-          pkgs.fuse # Provides FUSE 2 support
-          pkgs.libpulseaudio # Often needed for sound in AppImages
+          pkgs.fuse
+          pkgs.libpulseaudio
         ];
       };
     };
